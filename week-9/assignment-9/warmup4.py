@@ -6,11 +6,13 @@ def urlcorrection(url):
 
 user_url = input("What url are you seeking to see if it is real?: ").lower().strip()
 
+if user_url[:7] != "https://":
+    user_url = urlcorrection(user_url)
+    
 if user_url == "" or user_url == "none":
     user_url = ("https://thisurldoesnotexist.example.com")
 
-if user_url[:7] != "https://":
-    user_url = urlcorrection(user_url)
+
   
 try:
     response = requests.get(user_url)

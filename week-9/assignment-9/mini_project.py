@@ -78,4 +78,4 @@ while True:
     elif user_choice == "3":
         quit()
     else:
-        print("That is an invalid entry, please try again")
+        print(f" {user_choice} is an invalid entry, please try again")
