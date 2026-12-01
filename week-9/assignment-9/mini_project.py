@@ -65,17 +65,17 @@ def filter_region(data, search_term):
 
 while True:
     print("=== Country Explorer ===\n1.        Search by name\n2.      Filter by region\n3.                  Quit")
-    user_choice = int(input("Choose an option  (1-3): "))
-
-    if user_choice == 1:
+    user_choice = input("Choose an option  (1-3): ")
+    
+    if user_choice == "1":
         country_name = input("What country would you like to look up?: ").strip().lower()
         name_search = search_name(cleaned, country_name)
         for country in name_search:
                 print(f"{country['name']} - Capital: {country['capital']} | Region: {country['region']} | Population: {country['population']}")
-    elif user_choice == 2:
+    elif user_choice == "2":
         region = input("What region would you like to look into?: ").strip().lower()
         region_filer = filter_region(cleaned, region)
-    elif user_choice == 3:
+    elif user_choice == "3":
         quit()
     else:
         print("That is an invalid entry, please try again")
