@@ -16,7 +16,7 @@ country_data = response.json()["data"]["objects"]
 
 top10_cmn_ctry_names = []
 for row_num, country in enumerate(country_data):
-        if row_num <= 10:
+        if row_num < 10:
             top10_cmn_ctry_names.append(country["names"]["common"])
 
 for country_name in top10_cmn_ctry_names:

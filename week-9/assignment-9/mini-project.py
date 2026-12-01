@@ -29,6 +29,7 @@ try:
     restcountry_data = response.json()["data"]["objects"]
 except requests.exceptions.RequestException as e:
         print(f"Error fetching data: {e}")
+        exit()
 
 cleaned = []
 
